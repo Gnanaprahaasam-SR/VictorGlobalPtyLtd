@@ -21,7 +21,7 @@ function Home() {
 
         </div>
         <div className="col-lg-7 col-md-12 my-3">
-          <img src={homePageData.image} alt={homePageData.welcomeMessage} width="100%" />
+          <img className="image-shadow" src={homePageData.image} alt={homePageData.welcomeMessage} width="100%" />
         </div>
       </div>
       <div className='row'>

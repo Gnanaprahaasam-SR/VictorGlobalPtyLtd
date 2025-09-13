@@ -237,3 +237,7 @@ h1,h2,h3,h4,h5,h6{
 .home-solutions-image {
   border-radius: 20px;
 }
+
+.image-shadow{
+  filter: drop-shadow(6px 6px 15px var(--primary-color));
+}

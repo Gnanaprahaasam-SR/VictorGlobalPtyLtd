@@ -24,7 +24,7 @@ const ServiceCard = ({ title, description, icon: Icon }) => {
           <h2 className='service-heading'>{servicesData.title}</h2>
         </div>
         <div className="col-md-7">
-          <img src={servicesData.image} alt={servicesData.title} width="100%" />
+          <img className="image-shadow"  src={servicesData.image} alt={servicesData.title} width="100%" />
         </div>
        
       </div>

@@ -89,7 +89,7 @@ function ContactUs() {
           <h2 className='service-heading'>{contactUsPageData.title}</h2>
         </div>
         <div className="col-md-6">
-          <img src={contactUsPageData.image} alt={contactUsPageData.title} width="100%" />
+          <img className="image-shadow" src={contactUsPageData.image} alt={contactUsPageData.title} width="100%" />
         </div>
       </div>
       <div className='row'>
